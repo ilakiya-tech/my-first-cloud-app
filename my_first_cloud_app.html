@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloud App</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f0f4ff;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: #4169e1;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #greeting {
+            color: green;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Cloud App</h1>
+
+    <form id="nameForm">
+        <label>Enter your name:</label>
+        <input type="text" id="name"
+               placeholder="Your name" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="greeting"></p>
+
+    <script>
+        document.getElementById("nameForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            document.getElementById("greeting").textContent =
+                "Hello, " + name + "!";
+        });
+    </script>
+
+</body>
+</html>
